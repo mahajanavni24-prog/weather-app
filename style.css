@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a0a2e;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #2d1b4e;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 500px;
+  text-align: center;
+  border: 1px solid rgba(255, 100, 50, 0.2);
+}
+
+h1 {
+  color: #ff6b35;
+  margin-bottom: 1.5rem;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 100, 50, 0.3);
+  background: #1a0a2e;
+  color: white;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+button {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #e55a25, #e07d10);
+}
+
+.weather-container {
+  background: #1a0a2e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  border: 1px solid rgba(255, 100, 50, 0.2);
+}
+
+#city-name {
+  color: #f7931e;
+  font-size: 24px;
+  margin-bottom: 1rem;
+}
+
+#temperature {
+  color: #ff6b35;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+#description {
+  color: #ffb347;
+  font-size: 16px;
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+}
+
+#humidity, #wind-speed {
+  color: #cc8899;
+  font-size: 14px;
+  margin-bottom: 0.5rem;
+}
+
+.error-container {
+  background: #3d0000;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+#error-message {
+  color: #ff6b6b;
+  font-size: 15px;
+}
